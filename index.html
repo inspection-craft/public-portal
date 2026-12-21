@@ -96,18 +96,40 @@ a:hover{text-decoration:underline}
 const USER = "itoshiaki2008-coder";
 // [グループ, リポジトリ名またはURL, 説明]  ※URLで始まる行は外部サイト扱い（新しいタブ）
 const DATA = [
- ["安全設備","anzenven","小型船舶安全設備等（知床関係）義務化 — ベン図"],
- ["安全設備","ikada","小型船舶事業船のいかだ申告"],
- ["航区","article7_simulator","小型船舶航行区域選択"],
- ["航区","maplink","小型船舶用航行区域白地図プロッティング"],
- ["航区","jci_links_final","小型船舶主航行区域検索"],
- ["航区","loetemp","小型船舶安全規則細則附属書16_低水温水域マップ"],
- ["備品","anchor","小型船舶係船索アンカーロープ種類選択"],
- ["備品","rinjikaikou","小型船舶臨時検査－回航用追加法定備品"],
- ["備品","radio_equipment","小型船舶に搭載する無線設備"],
- <!--　["手数料","https://jci.go.jp/procedure/tesuuryou.html","小型船舶検査機構手数料"]-->
 
- ["検査対象","inspection_target","小型船舶検査の適用除外"],  
+  
+["速力・出力・航行区域","boat-simulator","適正出力オーバーパワー判定"],
+["速力・出力・航行区域","max_speed","最強速力計算"],
+["速力・出力・航行区域","Suddenstart","急発進防止装置"],
+["速力・出力・航行区域","highspeed","高速艇判定"],
+["航行区域","article7_simulator","航行区域選択"],
+["航行区域","jci_links_final","主航行区域検索"],
+["航行区域","maplink","用航行区域白地図プロッティング"],
+["復原性・定員","stability_simulator","定員算定"],
+["復原性・定員","appendix2_6_simulator","ミニボート復原性"],
+["復原性・定員","annex_2_2_stability","2-2復原性"],
+["復原性・定員","outboard_freeboard","船外機交換に伴う最大搭載人員の算定に..."],
+["装備・法定備品","ship_light","灯火類"],
+["装備・法定備品","anchor","係船索アンカーロープ種類選択"],
+["装備・法定備品","radio_equipment","無線設備"],
+["装備・法定備品","rinjikaikou","臨時検査－回航用追加法定備品"],
+["装備・法定備品","ul","水上オートバイ用UL承認ジャケット"],
+["安全義務","anzenven","安全設備等（知床関係）義務化 — ベン図"],
+["安全義務","ikada","事業船のいかだ申告"],
+["安全義務","loetemp","安全規則細則附属書16_低水温水域マップ"],
+["安全義務","flush_hatch_drain","フラッシュハッチコーミング面積、放水..."],
+["登録事務","jci_fee_tables","検査機構手数料"],
+["登録事務","deadline","登録の是正期限"],
+["登録事務","inspection_target","検査対象"],
+["登録事務","Grosstonnage","20ton以下船舶の総トン数計算"],
+["強度試験棟","droptest","落下試験"],
+["強度試験棟","frp_strength","15m未満板厚強度判定"],
+["強度試験棟","dammyweight","安全規則附属書[7]浮沈性安定性で用いる..."],
+["Communication","Exercise","動画の紹介、メモ"],
+["Communication","cryptotool","汎用ローカルファイル暗号・復号化tool"],
+["Communication","toolcreatelec","tool作成レク"],
+
+
 ];
 const items = DATA.map(([g, r, d]) => {
   const ext = /^https?:\/\//.test(r);
