@@ -93,7 +93,7 @@ a:hover{text-decoration:underline}
 </div>
 
 <script>
-const USER = "portal.inspection-craft.workers.dev";
+const USER = "portal.inspection-craft";
 // [グループ, リポジトリ名またはURL, 説明]  ※URLで始まる行は外部サイト扱い（新しいタブ）
 const DATA = [
 
@@ -134,7 +134,7 @@ const DATA = [
 const items = DATA.map(([g, r, d]) => {
   const ext = /^https?:\/\//.test(r);
   return {g, id: ext ? "fee" : r, name: r, desc: d, ext,
-          url: ext ? r : `https://${USER}.github.io/${r}/`};
+          url: ext ? r : `https://${USER}.workers.dev/${r}/`};
 });
 const groups = [...new Set(items.map(i => i.g))];
 
